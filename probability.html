@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="600">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>上涨概率榜</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0b0e11;color:#eaecef;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+     padding:24px 16px 48px;line-height:1.5}
+.wrap{max-width:1280px;margin:0 auto}
+.nav{font-size:12.5px;margin-bottom:12px}
+.nav a{color:#f0b90b;text-decoration:none;margin-right:14px}
+.nav a:hover{text-decoration:underline}
+h1{font-size:22px;font-weight:700}
+h1 span{color:#f0b90b}
+.sub{color:#848e9c;font-size:12.5px;margin-top:4px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 6px}
+.stat{background:#161a1e;border:1px solid #232830;border-radius:9px;padding:10px 16px;min-width:120px}
+.stat i{display:block;color:#848e9c;font-size:11.5px;font-style:normal;margin-bottom:3px}
+.stat b{font-size:18px}
+h2{font-size:15px;margin:26px 0 4px;padding-left:9px;border-left:3px solid #f0b90b}
+.note{color:#5e6673;font-size:11.5px;margin:2px 0 9px;padding-left:12px;line-height:1.7}
+table{width:100%;border-collapse:collapse;background:#161a1e;border-radius:9px;overflow:hidden;font-size:12.5px}
+thead th{background:#1e2329;color:#848e9c;font-weight:600;text-align:right;padding:9px 8px;white-space:nowrap;font-size:11.5px}
+thead th:first-child,tbody td:first-child{text-align:left;padding-left:12px}
+tbody td{padding:7px 8px;text-align:right;border-top:1px solid #232830;white-space:nowrap;font-variant-numeric:tabular-nums}
+tbody tr:hover{background:#1c2126}
+.rk{color:#5e6673}.sym{font-weight:600}.up{color:#0ecb81}.down{color:#f6465d}.mut{color:#848e9c}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+.warn{background:#1a1610;border:1px solid #3a2f14;border-left:3px solid #f0b90b;border-radius:7px;
+      padding:10px 14px;font-size:12px;color:#c9b98a;margin:10px 0;line-height:1.7}
+</style></head><body><div class="wrap">
+<div class="nav"><a href="/">主榜</a><a href="/probability">上涨概率榜</a><a href="/regime">三分类</a><a href="/regime-card">小卡片</a><a href="/status">状态</a></div>
+<h1>山寨币 · <span>历史上涨概率榜</span></h1>
+<div class="sub">生成于 2026-12-28 20:29（北京时间）｜已排除市值前 10：BTC ETH USDC BNB XRP TRX HYPE ZEC LINK XLM｜全市场 372 个合约参与排名</div>
+<div class="stats">
+<div class="stat"><i>模型最高概率</i><b>48.1%</b></div>
+<div class="stat"><i>Top30 平均概率</i><b>47.0%</b></div>
+<div class="stat"><i>历史基准胜率</i><b>45.6%</b></div>
+<div class="stat"><i>评估样本</i><b>0</b></div>
+</div>
+<div class="warn">这不是「真概率」，是 1 年 70,453 个历史样本里「同样条件下 24 小时后上涨的频率」。
+最高也只有 48.1%——比基准 45.6% 高 2.4 个点。它只说明「比平均好一点」，不说明「大概率涨」。</div>
+<h2>Top 30（按历史上涨概率从高到低）</h2>
+<div class="note">概率：5 个因子分桶胜率加权（24h涨跌30% + 7d涨跌15% + 费率25% + 成交量突变20% + OI张数变化10%）。
+平均涨幅：历史上涨的时候平均涨多少。EV = 概率×平均涨幅 + (1−概率)×平均跌幅。已扣 0.1% 成本。</div>
+<table><thead><tr><th>#</th><th>币种</th><th>概率</th><th>平均涨幅</th><th>EV</th><th>24h</th><th>7d</th>
+<th>费率年化</th><th>成交量突变</th><th>OI变化</th><th>市值</th></tr></thead><tbody><tr><td class='rk'>1</td><td class='sym'>ACH</td><td class='up'><b>48.1%</b></td><td>5.93%</td><td class='up'>+0.27%</td><td>-10.5%</td><td>-6.6%</td><td>+10%</td><td>2.45x</td><td>+9.6%</td><td class='mut'>$28M</td></tr><tr><td class='rk'>2</td><td class='sym'>BIGTIME</td><td class='up'><b>47.8%</b></td><td>6.44%</td><td class='up'>+0.28%</td><td>-14.3%</td><td>+9.9%</td><td>-53%</td><td>2.20x</td><td>-36.6%</td><td class='mut'>$14M</td></tr><tr><td class='rk'>3</td><td class='sym'>RESOLV</td><td class='up'><b>47.6%</b></td><td>5.99%</td><td class='up'>+0.19%</td><td>-10.0%</td><td>-25.3%</td><td>+2%</td><td>0.24x</td><td>+1.0%</td><td class='mut'>$4M</td></tr><tr><td class='rk'>4</td><td class='sym'>MAGIC</td><td class='up'><b>47.4%</b></td><td>5.38%</td><td class='up'>+0.09%</td><td>-10.2%</td><td>-10.8%</td><td>+5%</td><td>0.96x</td><td>+1.3%</td><td class='mut'>$24M</td></tr><tr><td class='rk'>5</td><td class='sym'>USELESS</td><td class='up'><b>47.4%</b></td><td>5.30%</td><td class='up'>+0.10%</td><td>-12.7%</td><td>-8.8%</td><td>+5%</td><td>0.60x</td><td>+0.8%</td><td class='mut'>$110M</td></tr><tr><td class='rk'>6</td><td class='sym'>SAPIEN</td><td class='up'><b>47.3%</b></td><td>5.28%</td><td class='up'>+0.11%</td><td>-11.4%</td><td>-4.7%</td><td>+5%</td><td>0.56x</td><td>-1.4%</td><td class='mut'>$10M</td></tr><tr><td class='rk'>7</td><td class='sym'>PRL</td><td class='up'><b>47.2%</b></td><td>5.11%</td><td class='up'>+0.22%</td><td>-5.4%</td><td>+0.5%</td><td>+5%</td><td>2.16x</td><td>+4.3%</td><td class='mut'>$9M</td></tr><tr><td class='rk'>8</td><td class='sym'>SIREN</td><td class='up'><b>47.2%</b></td><td>5.39%</td><td class='up'>+0.09%</td><td>-10.0%</td><td>-16.5%</td><td>+19%</td><td>0.74x</td><td>-4.1%</td><td class='mut'>$6M</td></tr><tr><td class='rk'>9</td><td class='sym'>ZRO</td><td class='up'><b>47.2%</b></td><td>5.22%</td><td class='up'>+0.20%</td><td>-9.7%</td><td>-15.3%</td><td>+5%</td><td>2.12x</td><td>+9.5%</td><td class='mut'>$454M</td></tr><tr><td class='rk'>10</td><td class='sym'>EDEN</td><td class='up'><b>47.1%</b></td><td>4.86%</td><td class='up'>+0.11%</td><td>-6.9%</td><td>-24.5%</td><td>+3%</td><td>0.61x</td><td>+2.2%</td><td class='mut'>$19M</td></tr><tr><td class='rk'>11</td><td class='sym'>PONS</td><td class='up'><b>47.1%</b></td><td>4.85%</td><td class='up'>+0.09%</td><td>-8.0%</td><td>-20.0%</td><td>+5%</td><td>0.80x</td><td>-2.8%</td><td class='mut'>$76M</td></tr><tr><td class='rk'>12</td><td class='sym'>ALICE</td><td class='up'><b>47.1%</b></td><td>5.11%</td><td class='up'>+0.21%</td><td>-7.9%</td><td>+0.6%</td><td>+5%</td><td>2.74x</td><td>-9.4%</td><td class='mut'>$8M</td></tr><tr><td class='rk'>13</td><td class='sym'>RVN</td><td class='up'><b>47.0%</b></td><td>5.61%</td><td class='up'>+0.11%</td><td>-12.2%</td><td>-5.7%</td><td>+5%</td><td>0.37x</td><td>+5.7%</td><td class='mut'>$8M</td></tr><tr><td class='rk'>14</td><td class='sym'>PLAY</td><td class='up'><b>46.9%</b></td><td>6.94%</td><td class='up'>+0.30%</td><td>-11.1%</td><td>+34.1%</td><td>+5%</td><td>0.35x</td><td>-20.6%</td><td class='mut'>$9M</td></tr><tr><td class='rk'>15</td><td class='sym'>HANA</td><td class='up'><b>46.9%</b></td><td>5.57%</td><td class='up'>+0.05%</td><td>-10.1%</td><td>-7.1%</td><td>+5%</td><td>1.59x</td><td>-2.9%</td><td class='mut'>$11M</td></tr><tr><td class='rk'>16</td><td class='sym'>AT</td><td class='up'><b>46.9%</b></td><td>5.76%</td><td class='up'>+0.15%</td><td>-12.2%</td><td>+6.6%</td><td>+5%</td><td>0.40x</td><td>-8.1%</td><td class='mut'>$15M</td></tr><tr><td class='rk'>17</td><td class='sym'>FF</td><td class='up'><b>46.9%</b></td><td>6.43%</td><td class='up'>+0.06%</td><td>-18.9%</td><td>-31.3%</td><td>+5%</td><td>1.89x</td><td>+1.8%</td><td class='mut'>$122M</td></tr><tr><td class='rk'>18</td><td class='sym'>TOWNS</td><td class='up'><b>46.9%</b></td><td>5.60%</td><td class='up'>+0.12%</td><td>-10.1%</td><td>+3.6%</td><td>+5%</td><td>0.14x</td><td>-3.6%</td><td class='mut'>$3M</td></tr><tr><td class='rk'>19</td><td class='sym'>MTL</td><td class='up'><b>46.8%</b></td><td>4.72%</td><td class='up'>+0.11%</td><td>-3.7%</td><td>+2.5%</td><td>+5%</td><td>2.25x</td><td>+3.9%</td><td class='mut'>$17M</td></tr><tr><td class='rk'>20</td><td class='sym'>CFG</td><td class='up'><b>46.8%</b></td><td>4.43%</td><td class='up'>+0.07%</td><td>-5.7%</td><td>+6.3%</td><td>-18%</td><td>0.66x</td><td>-24.7%</td><td class='mut'>$33M</td></tr><tr><td class='rk'>21</td><td class='sym'>IOTA</td><td class='up'><b>46.8%</b></td><td>4.25%</td><td class='up'>+0.01%</td><td>-5.8%</td><td>-3.5%</td><td>-10%</td><td>0.90x</td><td>+1.2%</td><td class='mut'>$111M</td></tr><tr><td class='rk'>22</td><td class='sym'>DUSK</td><td class='up'><b>46.8%</b></td><td>4.74%</td><td class='up'>+0.08%</td><td>-3.4%</td><td>-7.1%</td><td>+5%</td><td>2.17x</td><td>-1.5%</td><td class='mut'>$32M</td></tr><tr><td class='rk'>23</td><td class='sym'>BICO</td><td class='up'><b>46.7%</b></td><td>4.72%</td><td class='up'>+0.10%</td><td>-2.6%</td><td>-0.3%</td><td>+11%</td><td>2.48x</td><td>-2.9%</td><td class='mut'>$7M</td></tr><tr><td class='rk'>24</td><td class='sym'>TURTLE</td><td class='up'><b>46.7%</b></td><td>4.72%</td><td class='up'>+0.10%</td><td>-2.7%</td><td>+3.0%</td><td>+5%</td><td>2.97x</td><td>-1.9%</td><td class='mut'>$4M</td></tr><tr><td class='rk'>25</td><td class='sym'>SKYAI</td><td class='up'><b>46.7%</b></td><td>7.48%</td><td class='up'>+0.09%</td><td>-25.3%</td><td>-6.8%</td><td>-38%</td><td>0.65x</td><td>-26.2%</td><td class='mut'>$78M</td></tr><tr><td class='rk'>26</td><td class='sym'>XAN</td><td class='up'><b>46.7%</b></td><td>5.81%</td><td class='up'>+0.20%</td><td>-6.6%</td><td>-14.6%</td><td>+51%</td><td>0.98x</td><td>+1.1%</td><td class='mut'>$16M</td></tr><tr><td class='rk'>27</td><td class='sym'>RE</td><td class='up'><b>46.7%</b></td><td>4.47%</td><td class='up'>+0.03%</td><td>-6.8%</td><td>-7.7%</td><td>+5%</td><td>0.95x</td><td>+6.2%</td><td class='mut'>$21M</td></tr><tr><td class='rk'>28</td><td class='sym'>APT</td><td class='up'><b>46.7%</b></td><td>4.31%</td><td class='down'>-0.03%</td><td>-5.6%</td><td>-6.5%</td><td>-10%</td><td>1.15x</td><td>+1.6%</td><td class='mut'>$292M</td></tr><tr><td class='rk'>29</td><td class='sym'>XTZ</td><td class='up'><b>46.7%</b></td><td>4.26%</td><td class='up'>+0.02%</td><td>-5.5%</td><td>-3.4%</td><td>-4%</td><td>0.58x</td><td>+0.2%</td><td class='mut'>$196M</td></tr><tr><td class='rk'>30</td><td class='sym'>FIL</td><td class='up'><b>46.7%</b></td><td>4.25%</td><td class='down'>-0.00%</td><td>-6.1%</td><td>-4.4%</td><td>-9%</td><td>0.87x</td><td>-0.0%</td><td class='mut'>$360M</td></tr></tbody></table>
+<h2>学习闭环 · 真实结果校准</h2><div class='note'>还没有 24 小时后的评估结果。每次运行都会存档预测，24 小时后自动核对真实涨跌，校准表会出现在这里。</div>
+<div class="note" style="margin-top:14px">页面每 10 分钟自动重载。概率每 60 分钟重算一次。
+口径：价格取币安 USDT-M 永续 1h K线，费率取最近一次资金费率年化，成交量突变 = 近24h成交额 ÷ 前7天日均。
+<b>不构成任何投资建议</b>，历史数据不代表未来。</div>
+</div></body></html>
